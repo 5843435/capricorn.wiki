@@ -1,5 +1,5 @@
-コマンド
-rails dbconsole
-スキーマ確認
-.schema
+コマンド<br>
+rails dbconsole<br>
+スキーマ確認<br>
+.schema<br>
 
