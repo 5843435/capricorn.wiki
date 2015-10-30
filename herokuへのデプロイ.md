@@ -1,7 +1,20 @@
-### リポジトリプッシュとデプロイ
+### heroku へのpush、デプロイ方法
+① .git/config ファイルを修正
+　[remote "heroku"]
+   url = git@heroku.com:ほにゃらら.git
+
+　部分を git@heroku.com:rails-capricorn.git に編集する
+
+  git remote set-url heroku git@heroku.com:rails-capricorn.git
+ このコマンドだけでもいけるかも
+
+②git push heroku master
+でローカルのmasterブランチをherokuにpush および デプロイ
+
 - git push heroku ブランチ名
 - ブランチがmasterなら自動デプロイされる
 - master以外なら ブランチ名:master でデプロイされる
+
 
 ### log
 - heroku logs　でログ閲覧化
