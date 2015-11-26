@@ -1,0 +1,1 @@
+http://blog.scimpr.com/2015/05/02/rails%E3%81%AE%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E3%81%ABjquery-ui%E3%81%AEslider%E3%82%92%E4%BD%BF%E3%81%86/
